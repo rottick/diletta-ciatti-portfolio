@@ -1,0 +1,62 @@
+@font-face {
+    font-family: "Lora";
+    src: url("../assets/fonts/Lora-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Garet";
+    src: url(../assets/fonts/Garet-Book.ttf);
+}
+
+body {
+    margin: 2%;
+    height: 100dvh;
+    background-color: #f8f7ff;
+}
+
+h1 {
+  color: #6256af;
+  font-family: "Lora";
+  font-weight: 100;
+}
+
+h2 {
+    color: #6256af;
+}
+
+p {
+    font-family: "Garet";
+    font-weight: 500;
+}
+
+#hamburger {
+    filter: brightness(0) saturate(100%)
+    invert(36%) sepia(92%)
+    saturate(389%) hue-rotate(208deg)
+    brightness(84%) contrast(91%);
+    height: 45px;
+}
+
+#name-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#pink-circle {
+    background-color: #ffd8be;
+    height: 400px;
+    width: 400px;
+    border-radius: 100%;
+}
+
+#name {
+    font-weight: bold;
+    font-size: 4rem;
+}
+
+#presentation {
+    display: flex;
+    flex-direction: column;
+    padding: 0% 20%;
+}
