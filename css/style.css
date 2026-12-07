@@ -10,7 +10,7 @@
 
 body {
     margin: 2%;
-    height: 100dvh;
+    min-height: 100dvh;
     background-color: #f8f7ff;
 }
 
@@ -26,7 +26,6 @@ h2 {
 
 p {
     font-family: "Garet";
-    font-weight: 500;
 }
 
 #hamburger {
@@ -69,6 +68,13 @@ p {
     display: flex;
     flex-direction: column;
     padding: 0% 15%;
+}
+
+#presentation p {
+    text-align: justify;
+    width: 100%;
+    font-size: clamp(20px, 1.4vw, 30px);;
+    font-weight: 500;
 }
 
 footer {
