@@ -48,15 +48,35 @@ p {
     height: 400px;
     width: 400px;
     border-radius: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#diletta-pic {
+    height: 335px;
+    border-radius: 10%;
 }
 
 #name {
     font-weight: bold;
     font-size: 4rem;
+    text-align: center;
 }
 
 #presentation {
     display: flex;
     flex-direction: column;
-    padding: 0% 20%;
+    padding: 0% 15%;
+}
+
+footer {
+    text-align: center;
+    padding-bottom: 1px;
+}
+
+#footer-text {
+    opacity: 0.5;
+    font-size: 14px;
 }
