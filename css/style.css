@@ -9,11 +9,13 @@
 }
 
 body {
-    margin-top: 2%;
-    margin-left: 2.5%;
     min-height: 100dvh;
     background-color: #f8f7ff;
-    overflow-x: hidden;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
 }
 
 h1 {
@@ -30,6 +32,45 @@ p {
     font-family: "Garet";
 }
 
+#menu {
+    background-color: #9381ff;
+    width: 320px;
+    height: 100%;
+    position: fixed;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+#home-icon {
+    filter: brightness(0) saturate(100%)
+    invert(96%) sepia(61%)
+    saturate(387%) hue-rotate(181deg)
+    brightness(100%) contrast(102%);
+    height: 45px;
+    padding-top: 16.438px;
+    padding-left: 3%;
+    padding-bottom: 8%;
+    align-self: flex-start;
+}
+
+#menu-flex-container {
+    padding-left: 3%;
+}
+
+#menu h1 {
+    margin: 0;
+    font-weight: 900;
+    color: #343434;
+    font-size: 45px;
+}
+
+#menu p {
+    color: #f8f7ff;
+    font-weight: 600;
+    font-size: 18px;
+}
+
 #hamburger {
     filter: brightness(0) saturate(100%)
     invert(36%) sepia(92%)
@@ -37,6 +78,8 @@ p {
     brightness(84%) contrast(91%);
     transition: 0.1s;
     height: 45px;
+    margin-top: 2%;
+    margin-left: 2%;
 }
 
 #hamburger:hover {
