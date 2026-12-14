@@ -9,7 +9,8 @@
 }
 
 body {
-    margin: 2%;
+    margin-top: 2%;
+    margin-left: 2.5%;
     min-height: 100dvh;
     background-color: #f8f7ff;
 }
@@ -33,10 +34,18 @@ p {
     invert(36%) sepia(92%)
     saturate(389%) hue-rotate(208deg)
     brightness(84%) contrast(91%);
+    transition: 0.1s;
     height: 45px;
 }
 
-#name-box {
+#hamburger:hover {
+    filter: brightness(0) saturate(100%)
+    invert(95%) sepia(66%)
+    saturate(622%) hue-rotate(299deg)
+    brightness(97%) contrast(109%);
+}
+
+#pic-box {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -56,12 +65,33 @@ p {
 #diletta-pic {
     height: 335px;
     border-radius: 10%;
+    transition: 1s;
+}
+
+#diletta-pic:hover {
+    transform: scale(1.2);
+}
+
+#pic-box:has(#diletta-pic:hover) #name-box {
+  background-color: #ffd8be;
+}
+
+#name-box {
+    background-color: transparent;
+    height: fit-content;
+    margin: 2% 0%;
+    transition: 0.8s;
 }
 
 #name {
     font-weight: bold;
-    font-size: 4rem;
+    font-size: 78px;
     text-align: center;
+    margin: 0;
+}
+
+.decoration {
+    background-color: #fca4b7;
 }
 
 #presentation {
