@@ -32,14 +32,27 @@ p {
     font-family: "Garet";
 }
 
+#veil {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 0.5;
+    display: none;
+}
+
 #menu {
     background-color: #9381ff;
     width: 320px;
     height: 100%;
     position: fixed;
-    z-index: 1;
+    z-index: 2;
     display: flex;
     flex-direction: column;
+    display: none;
 }
 
 #home-icon {
@@ -69,6 +82,7 @@ p {
     color: #f8f7ff;
     font-weight: 600;
     font-size: 18px;
+    padding-left: 5px;
 }
 
 #hamburger {
@@ -76,10 +90,12 @@ p {
     invert(36%) sepia(92%)
     saturate(389%) hue-rotate(208deg)
     brightness(84%) contrast(91%);
-    transition: 0.1s;
+    transition: filter 0.1s;
     height: 45px;
-    margin-top: 2%;
-    margin-left: 2%;
+    position: fixed;
+    top: 16px;
+    left: 20px;  
+    z-index: 3;
 }
 
 #hamburger:hover {
@@ -123,7 +139,6 @@ p {
 #name-box {
     background-color: transparent;
     height: fit-content;
-    margin: 2% 0%;
     transition: 0.8s;
 }
 
